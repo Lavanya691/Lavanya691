@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Lavanya Dasari
+# 👋 Hi, I'm Dasari Lavanya
 
 ### 💻 Aspiring Java Developer | Java Full Stack Developer
 
